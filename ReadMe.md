@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋, I'm Giorgi experienced Front-End Developer skilled in React, TypeScript, and modern web technologies. I build responsive, user-focused interfaces and enjoy turning ideas into interactive experiences.
+Hi 👋, I'm Giorgi Front-End Developer skilled in React, TypeScript, and modern web technologies. I build responsive, user-focused interfaces and enjoy turning ideas into interactive experiences.
 
 
 ## 🌐 Socials:
